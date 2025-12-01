@@ -1,0 +1,5 @@
+{
+  "name": "Service Availability Metrics",
+  "description": "A public health themed network monitoring dashboard with outage recording and visualization.",
+  "requestFramePermissions": []
+}
